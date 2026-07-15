@@ -1,5 +1,6 @@
 # Room Renting & Management System (Clean Architecture)
 This project has bee created by Maillard Ridensky
+N.B- The  pin to switch to  admin role is "admin1234"
 
 A python application demonstrating **Clean Architecture** principles through a Room Renting and Management application, modeled after standard clean architecture guidelines.
 
